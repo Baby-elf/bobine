@@ -1,0 +1,3 @@
+/wp-content/plugins/woo-discount-rules/v2/Assets/Js/awdr-dynamic-price.js
+/wp-content/cache/asset-cleanup/js/item/woo-discount-rules__v2__assets__js__awdr-dynamic-price-js-vc15d1534418e782a9113af0e19c7f950f6fdd5dd.js
+1757337916

@@ -1,0 +1,3 @@
+/wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css
+/wp-content/cache/asset-cleanup/css/item/header-footer-elementor__inc__widgets-css__frontend-css-v95d495c1bf26fe9fc6f7b00cf3d0922ed45f6037.css
+1758225132

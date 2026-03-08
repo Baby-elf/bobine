@@ -1,0 +1,67 @@
+<wpml-config>
+	<admin-texts>
+		<key name="trackship_email_settings">
+			<key name="in_transit">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="on_hold">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="return_to_sender">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="available_for_pickup">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="out_for_delivery">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="delivered">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="failure">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="exception">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="pickup_reminder">
+				<key name="subject" />
+				<key name="heading" />
+				<key name="content" />
+			</key>
+			<key name="common_settings">
+				<key name="track_button_Text" />
+				<key name="shipped_product_label" />
+				<key name="shipping_address_label" />
+			</key>
+		</key>
+		<key name="trackship_settings">
+			<key name="form_button_Text" />
+		</key>
+		<key name="smswoo_trackship_status_in_transit_sms_template"></key>
+		<key name="smswoo_trackship_status_available_for_pickup_sms_template"></key>
+		<key name="smswoo_trackship_status_out_for_delivery_sms_template"></key>
+		<key name="smswoo_trackship_status_failure_sms_template"></key>
+		<key name="smswoo_trackship_status_on_hold_sms_template"></key>
+		<key name="smswoo_trackship_status_exception_sms_template"></key>
+		<key name="smswoo_trackship_status_return_to_sender_sms_template"></key>
+		<key name="smswoo_trackship_status_delivered_sms_template"></key>
+	</admin-texts>
+</wpml-config>

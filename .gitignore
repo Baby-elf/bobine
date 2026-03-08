@@ -1,0 +1,7 @@
+/wp-config.php
+/wp-content/uploads/
+/wp-content/debug.log
+/*.sql
+/wp-admin/
+/wp-includes/
+# 只保留你需要的插件和主题目录

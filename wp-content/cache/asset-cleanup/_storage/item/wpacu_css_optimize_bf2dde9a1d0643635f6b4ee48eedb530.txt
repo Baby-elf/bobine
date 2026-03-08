@@ -1,0 +1,3 @@
+/wp-content/themes/maxstore-pro/css/product-style2.css
+/wp-content/cache/asset-cleanup/css/item/maxstore-pro__css__product-style2-css-va4b6c275ac2c80ec925b5c0c5c6abb79ba897356-wpacu-empty-file.css
+1683240240

@@ -1,0 +1,3 @@
+/*!/wp-content/themes/maxstore-pro/js/customscript.js*/
+jQuery(document).ready(function($){$('.navbar .dropdown > a, .dropdown-menu > li > a, .navbar .dropdown-submenu > a, .widget-menu .dropdown > a, .widget-menu .dropdown-submenu > a').click(function(){location.href=this.href})});jQuery(document).ready(function($){$("#back-top").hide();$(function(){$(window).scroll(function(){if($(this).scrollTop()>100){$('#back-top').fadeIn()}else{$('#back-top').fadeOut()}});$('#back-top a').click(function(){$('body,html').animate({scrollTop:0},800);return!1})})});jQuery(document).ready(function($){if($('.masonry-loop').length){var $grid=$('.masonry-loop').imagesLoaded(function(){$grid.masonry({itemSelector:'.masonry-entry'})})}})
+;

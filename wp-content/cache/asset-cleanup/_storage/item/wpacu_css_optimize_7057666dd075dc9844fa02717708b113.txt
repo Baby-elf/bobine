@@ -1,0 +1,3 @@
+/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css
+/wp-content/cache/asset-cleanup/css/item/woocommerce__assets__client__blocks__wc-blocks-css-v00873099d6f09072d2ff1518e07592244cfaa852.css
+1756997143

@@ -1,0 +1,3 @@
+/wp-content/plugins/customer-reviews-woocommerce/js/colcade.js
+/wp-content/cache/asset-cleanup/js/item/customer-reviews-woocommerce__js__colcade-js-vb8665ceb7b8bc789af36789eb19833af4e829760.js
+1758147062

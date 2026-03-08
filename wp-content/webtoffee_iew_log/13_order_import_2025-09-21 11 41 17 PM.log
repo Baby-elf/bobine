@@ -1,0 +1,5 @@
+09-22-2025 @ 00:41:17 - ---[ New import started at 2025-09-21 23:41:17 ] PHP Memory: 256 Mo, WP Memory: 256 Mo
+09-22-2025 @ 00:41:17 - Preparing for import.
+09-22-2025 @ 00:41:17 - Row :1 - Parsing item.
+09-22-2025 @ 00:41:17 - Row :1 - Parsing failed. Reason: Importing Order(ID) conflicts with an existing post. ID: 26620
+09-22-2025 @ 00:41:17 - ---[ Import ended at 2025-09-21 23:41:17]---

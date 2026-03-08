@@ -1,0 +1,3 @@
+/wp-content/uploads/kirki-cache/kirki-styles.css
+/wp-content/cache/asset-cleanup/css/item/content__uploads__kirki-cache__kirki-styles-css-v772a23cc02cfce3fb37ab8a9ad5b8f5156be9f35.css
+1758252222

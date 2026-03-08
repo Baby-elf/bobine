@@ -1,0 +1,3 @@
+/wp-content/plugins/customer-reviews-woocommerce/css/badges.css
+/wp-content/cache/asset-cleanup/css/item/customer-reviews-woocommerce__css__badges-css-v4141ec3ce79d9dc68da8a18fda5a5e4543065e36.css
+1758147062

@@ -1,0 +1,3 @@
+/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css
+/wp-content/cache/asset-cleanup/css/item/elementor__assets__lib__font-awesome__css__brands-css-v1375c0d400ae5b417c1ea3542c26fbfa5537d77c.css
+1758224190

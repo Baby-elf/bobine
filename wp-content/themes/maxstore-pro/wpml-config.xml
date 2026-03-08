@@ -1,0 +1,10 @@
+<wpml-config>
+	<admin-texts>
+		<key name="theme_mods_maxstore-pro">
+      <key name="footer-credits" />
+      <key name="infobox-text-left" />
+      <key name="infobox-text-right" />
+      <key name="repeater_services" />
+    </key>
+	</admin-texts>
+</wpml-config>

@@ -1,0 +1,3 @@
+/wp-content/themes/maxstore-pro/style.css
+/wp-content/cache/asset-cleanup/css/item/maxstore-pro__style-css-v0a2b9868105a2e68d25435a76a5a8c2f4117b0d0.css
+1743543078

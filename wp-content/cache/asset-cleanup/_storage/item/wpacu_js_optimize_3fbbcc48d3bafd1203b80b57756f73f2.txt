@@ -1,0 +1,3 @@
+/wp-content/themes/maxstore-pro/js/bootstrap.js
+/wp-content/cache/asset-cleanup/js/item/maxstore-pro__js__bootstrap-js-vdfce3d38c9c904a141bf34b9fc2798b2edf46e6b.js
+1582666833

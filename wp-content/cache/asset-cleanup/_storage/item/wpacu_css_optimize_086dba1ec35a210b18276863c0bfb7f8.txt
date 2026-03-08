@@ -1,0 +1,3 @@
+/wp-content/plugins/woocommerce-side-cart-premium/assets/css/xoo-wsc-fonts.css
+/wp-content/cache/asset-cleanup/css/item/woocommerce-side-cart-premium__assets__css__xoo-wsc-fonts-css-v959693a991737432f1a21656c00d1937c0cbbe93.css
+1758289038
